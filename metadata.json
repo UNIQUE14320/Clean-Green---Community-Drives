@@ -1,0 +1,6 @@
+{
+  "name": "Clean & Green - Community Drives",
+  "description": "Organize neighborhood cleanup and tree-planting drives, track two-stage attendance, earn points, and generate verified impact certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
